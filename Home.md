@@ -6,9 +6,9 @@ This wiki is the fast entry point for architecture, security, operations, and co
 
 - [Home](HOME.md)
 - [Architecture](https://github.com/ahmershahdev/commerza/wiki/ARCHITECTURE)
-- [Security Hardening](docs/wiki/SECURITY HARDENING.md)
-- [Operations Runbook](docs/wiki/OPERATIONS RUNBOOK.md)
-- [SEO, Robots, Sitemap, LLMs](docs/wiki/SEO CRAWLERS.md)
+- [Security Hardening](https://github.com/ahmershahdev/commerza/wiki/SECURITY-HARDENING)
+- [Operations Runbook](https://github.com/ahmershahdev/commerza/wiki/OPERATIONS-RUNBOOK)
+- [SEO, Robots, Sitemap, LLMs](https://github.com/ahmershahdev/commerza/wiki/SEO-Crawlers)
 - [API Surface Map](https://github.com/ahmershahdev/commerza/wiki/API-Surface)
 
 ## Intended Audience
