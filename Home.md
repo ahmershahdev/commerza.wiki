@@ -4,8 +4,8 @@ This wiki is the fast entry point for architecture, security, operations, and co
 
 ## Sections
 
-- [Home](docs/wiki/HOME.md)
-- [Architecture](docs/wiki/ARCHITECTURE.md)
+- [Home](HOME.md)
+- [Architecture](ARCHITECTURE.md)
 - [Security Hardening](docs/wiki/SECURITY HARDENING.md)
 - [Operations Runbook](docs/wiki/OPERATIONS RUNBOOK.md)
 - [SEO, Robots, Sitemap, LLMs](docs/wiki/SEO CRAWLERS.md)
