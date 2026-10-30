@@ -4,7 +4,7 @@
 
 This wiki documents the full admin folder architecture, API responsibilities, security controls, and operational workflows for performance-safe and secure maintenance.
 
-Root: `admin/`
+Root: `admin/`. APIs are grouped by domain under `admin/backend/api/<domain>/`, and auth lives in `admin/backend/auth/auth.php`.
 
 - `backend/`: Auth + admin APIs.
 - `frontend/`: Admin pages + UI assets.
